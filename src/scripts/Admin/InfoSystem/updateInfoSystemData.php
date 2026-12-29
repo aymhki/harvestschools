@@ -715,7 +715,7 @@ SCHOOL INFORMATION
 📍 LOCATION & CONTACT
 
 - Address: Borg Al Arab, Alexandria, Egypt
-- Phone: +201118900165
+- Phone: +201061894477
 - Email: $schoolContactEmail
 - Website: https://harvestschools.com
 - Facebook: https://www.facebook.com/HarvestInternationalSchools/

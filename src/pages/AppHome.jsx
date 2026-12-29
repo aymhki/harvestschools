@@ -18,8 +18,8 @@ import NotificationsActiveOutlinedIcon from '@mui/icons-material/NotificationsAc
 import CloudDownloadOutlinedIcon from '@mui/icons-material/CloudDownloadOutlined'
 import WidgetsOutlinedIcon from '@mui/icons-material/WidgetsOutlined'
 import TranslateIcon from '@mui/icons-material/Translate'
-import WhatsAppIcon from '@mui/icons-material/WhatsApp'
 import FacebookOutlinedIcon from '@mui/icons-material/FacebookOutlined'
+import ChatOutlinedIcon from '@mui/icons-material/ChatOutlined';
 import PlaceOutlinedIcon from '@mui/icons-material/PlaceOutlined'
 import CallOutlinedIcon from '@mui/icons-material/CallOutlined'
 import AlumniPostCard from '../modules/AlumniPostCard.jsx'
@@ -103,7 +103,7 @@ const COPY = {
             website: 'Full site',
         },
         links: {
-            whatsapp: 'Chat with us',
+            messenger: 'Chat with us',
             facebook: 'Facebook',
             directions: 'Directions',
             call: 'Call us',
@@ -165,7 +165,7 @@ const COPY = {
             website: 'الموقع الكامل',
         },
         links: {
-            whatsapp: 'تحدث معنا',
+            messenger: 'تحدث معنا',
             facebook: 'فيسبوك',
             directions: 'العنوان',
             call: 'اتصل بنا',
@@ -197,10 +197,10 @@ const QUICK_ACTIONS = [
 
 
 const CONNECT_LINKS = [
-    { id: 'whatsapp', url: 'https://wa.me/201118900165', Icon: WhatsAppIcon, needsNetwork: true },
+    { id: 'messenger', url: 'https://m.me/HarvestInternationalSchools', Icon: ChatOutlinedIcon, needsNetwork: true },
     { id: 'facebook', url: 'https://www.facebook.com/HarvestInternationalSchools/', Icon: FacebookOutlinedIcon, needsNetwork: true },
     { id: 'directions', url: 'https://maps.app.goo.gl/8nqczZg9sFAdCesw7', Icon: PlaceOutlinedIcon, needsNetwork: true },
-    { id: 'call', url: 'tel:+201118900165', Icon: CallOutlinedIcon, needsNetwork: false },
+    { id: 'call', url: 'tel:+201061894477', Icon: CallOutlinedIcon, needsNetwork: false },
 ]
 
 
