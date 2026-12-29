@@ -53,6 +53,7 @@ tmp
 
 .env.local
 .env.*.local
+.env
 
 docs
 

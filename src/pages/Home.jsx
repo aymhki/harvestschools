@@ -142,9 +142,9 @@ function Home() {
                         <span  onClick={() => window.open('tel:+201061894477')}>
                              {t("home.01061894477,")}
                         </span> &nbsp;
-                        <span  onClick={() => window.open('tel:+201118900165')}>
-                            {t("home.01118900165")}
-                        </span> &nbsp;
+                        {/*<span  onClick={() => window.open('tel:+201118900165')}>*/}
+                        {/*    {t("home.01118900165")}*/}
+                        {/*</span> &nbsp;*/}
                     </p>
 
 
