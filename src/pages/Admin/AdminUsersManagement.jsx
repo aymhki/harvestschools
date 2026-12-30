@@ -464,6 +464,8 @@ function AdminUsersManagement({loggedInUserId, setRefreshCurrentUserData}) {
                    allowSticky={true}
                    forceEnglishTable={true}
                    allowSearch={true}
+                   allowExport={true}
+                   exportFileName={'admin-actions-log'}
                    searchPlaceholder={'Search admin actions'}
                    defaultHiddenColumns={
                        [
